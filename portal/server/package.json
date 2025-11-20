@@ -8,12 +8,12 @@
         "start": "next start"
     },
     "dependencies": {
-        "@sentry/nextjs": "^8",
-        "@sentry/node": "^8.38.0",
+        "@sentry/nextjs": "^10",
+        "@sentry/node": "^8.49.0",
         "@vercel/analytics": "^1.4.1",
         "@vercel/edge-config": "^1.4.0",
         "common": "workspace:common",
-        "next": "14.2.21",
+        "next": "14.2.32",
         "redis": "^4.7.0"
     },
     "devDependencies": {
